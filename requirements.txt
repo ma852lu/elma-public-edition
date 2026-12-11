@@ -1,0 +1,25 @@
+# Core Orchestration (Required)
+requests>=2.32.0
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
+langchain-community>=0.3.0
+langgraph>=0.2.0
+typing-extensions>=4.12.0
+python-dotenv>=1.0.1
+duckduckgo-search>=6.0.0
+
+# Optional: Cloud, Containers & Document Parsers
+boto3>=1.35.0
+docker>=7.1.0
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+langchain-google-genai>=2.0.0
+
+# Optional: Quantum, Neuromorphic & Hardware Serial Modules
+numpy>=1.26.0
+pennylane>=0.38.0
+pyserial>=3.5
+scapy>=2.5.0
+paramiko>=3.4.0
+pyautogui>=0.9.54
+pytesseract>=0.3.10

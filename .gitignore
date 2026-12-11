@@ -1,0 +1,48 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+kubeconfig*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Local Data, Labs & Generated Artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.log
+Doutrina/
+lab/
+isos/
+elma_forensics/
+*.vhdx
+*.vmdk
+*.iso
+*.tar
+*.pcap
+Auditoria_*.pdf
+*_secured.*
+*_seguro.*
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
